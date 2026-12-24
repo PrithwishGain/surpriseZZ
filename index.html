@@ -1,0 +1,158 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8f3">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="A little Christmas anniversary surprise.">
+  <title>Our Journey</title>
+  <link rel="icon" type="image/svg+xml" href="heart.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="story.js" defer></script>
+</head>
+<body data-screen="intro">
+  <header class="site-header wrap">
+    <div class="wordmark"><span aria-hidden="true">♥</span> Our Journey</div>
+    <div class="header-date"><span aria-hidden="true">✦</span> 25 December</div>
+  </header>
+
+  <main class="wrap">
+    <div class="stage">
+      <div class="mascot" aria-hidden="true">
+        <div class="illustration">
+          <div class="art-frame"></div>
+          <span class="sparkle sparkle-one">✦</span><span class="sparkle sparkle-two">✧</span>
+          <span class="sparkle sparkle-three">✦</span><span class="sparkle sparkle-four">✧</span>
+          <span class="floating-heart heart-one">♥</span><span class="floating-heart heart-two">♥</span>
+          <div class="ground"></div>
+          <div class="bear bear-honey">
+            <div class="bear-body"></div>
+            <div class="bear-foot foot-left"></div><div class="bear-foot foot-right"></div>
+            <div class="bear-arm arm-left"></div><div class="bear-arm arm-right"></div>
+            <div class="ear ear-left"></div><div class="ear ear-right"></div>
+            <div class="bear-face">
+              <i class="eye eye-left"></i><i class="eye eye-right"></i>
+              <i class="cheek cheek-left"></i><i class="cheek cheek-right"></i>
+              <i class="muzzle"></i>
+            </div>
+            <div class="scarf"></div>
+          </div>
+          <div class="bear bear-cream">
+            <div class="bear-body"></div>
+            <div class="bear-foot foot-left"></div><div class="bear-foot foot-right"></div>
+            <div class="bear-arm arm-left"></div><div class="bear-arm arm-right"></div>
+            <div class="ear ear-left"></div><div class="ear ear-right"></div>
+            <div class="bear-face">
+              <i class="eye eye-left"></i><i class="eye eye-right"></i>
+              <i class="cheek cheek-left"></i><i class="cheek cheek-right"></i>
+              <i class="muzzle"></i>
+            </div>
+            <div class="scarf"></div>
+          </div>
+          <div class="gift"><i></i></div>
+        </div>
+        <div class="mascot-caption"><span></span> Me &amp; You <span></span></div>
+      </div>
+
+      <section class="screen opening" id="intro" aria-labelledby="intro-title">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> From me, to you</p>
+        <h1 id="intro-title" tabindex="-1">A surprise for my <em>Kuchuu Puchuu</em></h1>
+        <p class="subtitle">Do you want to see it?</p>
+        <button class="button button-primary" type="button" data-go="passcode">Yes, show me! <span aria-hidden="true">→</span></button>
+        <noscript><p>Turn on JavaScript to open your surprise.</p></noscript>
+      </section>
+
+      <section class="screen lock-screen" id="passcode" aria-labelledby="passcode-title" hidden>
+        <p class="eyebrow"><span aria-hidden="true">✦</span> Just for you</p>
+        <h1 id="passcode-title" tabindex="-1">A little <em>secret.</em></h1>
+        <p class="subtitle" id="passcode-hint">Hint: You already know it, sona. ♡</p>
+        <form id="passcode-form" autocomplete="off">
+          <label class="sr-only" for="code">Four-digit passcode</label>
+          <div class="code-entry">
+            <input id="code" type="text" inputmode="numeric" maxlength="4" aria-describedby="passcode-hint code-error" spellcheck="false">
+            <div class="code-slots" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+          </div>
+          <p class="code-error" id="code-error" role="status" lang="bn-Latn"></p>
+          <div class="keypad" aria-label="Number pad">
+            <button type="button" data-digit="1">1</button><button type="button" data-digit="2">2</button><button type="button" data-digit="3">3</button>
+            <button type="button" data-digit="4">4</button><button type="button" data-digit="5">5</button><button type="button" data-digit="6">6</button>
+            <button type="button" data-digit="7">7</button><button type="button" data-digit="8">8</button><button type="button" data-digit="9">9</button>
+            <button type="button" data-clear aria-label="Clear passcode">×</button><button type="button" data-digit="0">0</button><button type="button" data-delete aria-label="Delete last digit">⌫</button>
+          </div>
+          <button class="button button-primary unlock" type="submit">Unlock my surprise <span aria-hidden="true">♥</span></button>
+        </form>
+        <button class="text-button" type="button" data-go="intro"><span aria-hidden="true">←</span> Back</button>
+      </section>
+
+      <section class="screen welcome" id="welcome" aria-labelledby="welcome-title" hidden>
+        <p class="eyebrow"><span aria-hidden="true">✦</span> Christmas Day 2026</p>
+        <h1 id="welcome-title" tabindex="-1">Happy Anniversary,<br><em>amar sona!</em></h1>
+        <p class="subtitle">Thik ak bochor age aj i amader first dekha 🙃.</p>
+        <button class="button button-primary" type="button" data-go="fair">Relive our year <span aria-hidden="true">→</span></button>
+      </section>
+
+      <section class="screen memory fair-memory" id="fair" data-chapter="Our first Christmas" aria-labelledby="fair-title" hidden>
+        <div class="fair-garland" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <div class="memory-layout">
+          <div class="memory-copy">
+            <p class="eyebrow"><span aria-hidden="true">✦</span> <time datetime="2025-12-25">25 December 2025</time></p>
+            <h1 id="fair-title" tabindex="-1">The day <em>we met.</em></h1>
+            <div class="story-copy" lang="bn-Latn">
+              <p><strong>Aj o oi din ta mone pore khub 🙃.</strong> Hotat sunchi akjon extra asche mela ghurte , chini na jani na ke , dekhi akta chotto bachha bag niye pouche geche , dekhe cute laglo first e khub 🤧 .</p>
+              <p>Diye hotat kore Ki Holo jni na dekhchi Amra aksathe ride E pasa Pasi Bose achi 😳 , mone ache Tomar ? 🤭 Amar pant ta chipe dhore niyechile jokhon ride ta cholchilo .</p>
+            </div>
+          </div>
+          <div class="fair-photo">
+            <span class="photo-star photo-star-top" aria-hidden="true">✧</span>
+            <figure class="polaroid ride-photo">
+              <img src="photos/first-ride-1.jpg" width="452" height="295" alt="Us sitting next to each other on the ride with friends" loading="lazy">
+              <figcaption>Our first ride</figcaption>
+            </figure>
+            <span class="photo-star photo-star-bottom" aria-hidden="true">✦</span>
+          </div>
+        </div>
+        <div class="page-nav">
+          <button class="text-button" type="button" data-memory-back><span aria-hidden="true">←</span> Back</button>
+          <button class="button button-primary" type="button" data-memory-next hidden>The next day <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <section class="screen memory" id="message" data-chapter="The next day" aria-labelledby="message-title" hidden>
+        <div class="memory-layout">
+          <div class="memory-copy">
+            <p class="eyebrow"><span aria-hidden="true">✦</span> <time datetime="2025-12-26">26 December 2025</time></p>
+            <h1 id="message-title" tabindex="-1" lang="bn-Latn">Diye next <em>din elo…</em></h1>
+            <div class="story-copy" lang="bn-Latn">
+              <p>Akta kotha tomay bolini , thik I korechilam next year ei din ei bolbo 🥹</p>
+              <details class="confession">
+                <summary>Akta kotha ache <span aria-hidden="true">♡</span></summary>
+                <p>Eto din bole eschi je Tomar id ta suggestion E eschilo. But na , suggestion E ase Ni. Ami nijei Tomar id khuje tomay msg korechilam 🤧.</p>
+                <p>khub bhebe chinte , onek bar korte giyeo na kore then last e msg korechilam 😅 , ar otai chilo amar life er best decision 🥰</p>
+              </details>
+            </div>
+          </div>
+          <div class="photo-single">
+            <figure class="polaroid second-ride-photo">
+              <img src="photos/first-ride-2.jpg" width="428" height="316" alt="Another photo of us on the ride the night we met" loading="lazy">
+              <figcaption>The night before I messaged you</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="page-nav">
+          <button class="text-button" type="button" data-memory-back><span aria-hidden="true">←</span> Back</button>
+          <button class="button button-primary" type="button" data-memory-next hidden>Next memory <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer wrap">
+    <span>Christmas 2025 <span aria-hidden="true">♡</span> Christmas 2026</span>
+    <span id="chapter-status" hidden></span>
+  </footer>
+</body>
+</html>
+
