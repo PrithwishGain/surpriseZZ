@@ -14,14 +14,34 @@
 <body data-screen="intro">
   <header class="site-header wrap">
     <div class="wordmark"><span aria-hidden="true">♥</span> Our Journey</div>
-    <div class="header-date"><span aria-hidden="true">✦</span> 25 December</div>
   </header>
 
   <main class="wrap">
+    <div class="rose-rain" aria-hidden="true">
+      <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    </div>
     <div class="stage">
       <div class="mascot" aria-hidden="true">
         <div class="illustration">
           <div class="art-frame"></div>
+          <svg class="teddy-trimmings" viewBox="0 0 300 200" aria-hidden="true">
+            <defs>
+              <g id="pendant">
+                <path d="M0 0v88M25 0v45M-12 0v32" stroke="#c78b45" fill="none"/>
+                <path d="M0 72l5 11 12 1-9 8 3 13-11-7-11 7 3-13-9-8 12-1Z" fill="#ffc35d" stroke="#b57930"/>
+                <path d="M25 44c-9-14-23 1 0 14 23-13 9-28 0-14" fill="#c73b61"/>
+                <circle cx="-12" cy="33" r="4" fill="#fff4bb" stroke="#cc9247"/>
+              </g>
+            </defs>
+            <use href="#pendant" x="21"/>
+            <use href="#pendant" transform="translate(279 0) scale(-1 1.3)"/>
+            <g transform="translate(150 26)" fill="#da4165" stroke="#9c244b" stroke-width="1.4">
+              <path d="M0 0l-27 27 14-2 4 8L3 4l16 26 2-10 13 1Z"/>
+              <path d="M0 0Q-42-37-38-5T0 5Q42 30 38-3T0 0Z"/>
+              <path d="M-31 4Q-26-5 0 4Q25-8 32 3Q23 13 0 6Q-22 14-31 4" fill="#aa2348"/>
+              <rect x="-7" y="-6" width="14" height="16" rx="5" fill="#f36f83"/>
+            </g>
+          </svg>
           <span class="sparkle sparkle-one">✦</span><span class="sparkle sparkle-two">✧</span>
           <span class="sparkle sparkle-three">✦</span><span class="sparkle sparkle-four">✧</span>
           <span class="floating-heart heart-one">♥</span><span class="floating-heart heart-two">♥</span>
@@ -92,7 +112,7 @@
         <button class="button button-primary" type="button" data-go="fair">Relive our year <span aria-hidden="true">→</span></button>
       </section>
 
-      <section class="screen memory fair-memory" id="fair" data-chapter="Our first Christmas" aria-labelledby="fair-title" hidden>
+      <section class="screen memory fair-memory" id="fair" data-chapter="Our first Christmas" data-memory-photo="photos/christmas-fair.jpg" aria-labelledby="fair-title" hidden>
         <div class="fair-garland" aria-hidden="true">
           <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
         </div>
@@ -123,6 +143,16 @@
       <section class="screen memory" id="message" data-chapter="The next day" aria-labelledby="message-title" hidden>
         <div class="memory-layout">
           <div class="memory-copy">
+            <svg class="first-mail" viewBox="0 0 146 108" aria-hidden="true">
+              <path d="M5 97Q43 96 60 72C83 40 46 45 45 59C34 39 14 56 32 68Q83 95 108 43" fill="none" stroke="#b54566" stroke-width="1.6" stroke-dasharray="3 5" stroke-linecap="round"/>
+              <g fill="#da9740"><path d="M52 6q1 12 10 13-9 1-10 13-2-12-10-13 8-1 10-13M126 57q1 8 7 9-6 1-7 9-1-8-7-9 6-1 7-9"/></g>
+              <g transform="rotate(16 103 32)" stroke="#aa395d" stroke-width="1.6" stroke-linejoin="round">
+                <rect x="75" y="14" width="56" height="37" rx="4" fill="#ffbbca"/>
+                <path d="M77 49l26-21 26 21" fill="#ffe1dc"/>
+                <path d="M76 16l27 21 27-21" fill="#fff5e6"/>
+                <path d="M103 31c-7-10-17 2 0 11 17-9 7-21 0-11" fill="#c33359"/>
+              </g>
+            </svg>
             <p class="eyebrow"><span aria-hidden="true">✦</span> <time datetime="2025-12-26">26 December 2025</time></p>
             <h1 id="message-title" tabindex="-1" lang="bn-Latn">Diye next <em>din elo…</em></h1>
             <div class="story-copy" lang="bn-Latn">
@@ -143,11 +173,517 @@
         </div>
         <div class="page-nav">
           <button class="text-button" type="button" data-memory-back><span aria-hidden="true">←</span> Back</button>
+          <button class="button button-primary" type="button" data-memory-next hidden>Our first photo <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <section class="screen memory first-photo-memory" id="first-photo" data-chapter="Our first photo" aria-labelledby="first-photo-title" hidden>
+        <div class="memory-layout">
+          <div class="first-photo-heading">
+            <p class="eyebrow"><span aria-hidden="true">✦</span> When we started meeting</p>
+            <h1 id="first-photo-title" tabindex="-1">Our first <em>photo.</em></h1>
+          </div>
+          <div class="first-photo-print">
+            <figure class="polaroid chai-polaroid">
+              <div class="chai-photo-crop">
+                <img src="photos/first-photo-together.jpg" width="1600" height="1200" alt="Our first photo together, with a thumbs-up and a clay cup of chai" loading="lazy">
+              </div>
+              <figcaption>The chai I said no to <span aria-hidden="true">♡</span></figcaption>
+            </figure>
+            <div class="chai-sticker" aria-hidden="true"><i></i><i></i><span></span></div>
+          </div>
+          <div class="story-copy first-photo-note" lang="bn-Latn">
+            <p><strong>amader first photo eta aksathe .</strong></p>
+            <p>Mone ache tomar tumi amar sathe dekha korte aste ?☺️ , amake jete bolte medinipur but ami jetam na 🤣, diye tumi nijei chole aste 😏.</p>
+            <p>ei din o ami jbo na bolechilam but tumi chole eschile , ar cha khete khete amake cha offer korechile , ami na bole diyechilam 😅 , jani bohut jolechilo otay 🥲,sorry</p>
+          </div>
+        </div>
+        <div class="page-nav">
+          <button class="text-button" type="button" data-memory-back><span aria-hidden="true">←</span> Back</button>
+          <button class="button button-primary" type="button" data-memory-next hidden>A difficult choice <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <section class="screen memory choice-memory" id="difficult-choice" data-chapter="A difficult choice" aria-labelledby="choice-title" hidden>
+        <div class="memory-layout">
+          <div class="choice-heading">
+            <p class="eyebrow">Before we got together</p>
+            <h1 id="choice-title" tabindex="-1">A difficult <em>choice.</em></h1>
+          </div>
+          <figure class="choice-photo">
+            <img src="photos/the-difficult-choice.jpg" width="1600" height="1200" alt="The two of us sitting side by side outdoors during our conversation" loading="lazy">
+            <figcaption>When we talked about us</figcaption>
+          </figure>
+          <div class="story-copy choice-story" lang="bn-Latn">
+            <p>tar por elo sobcheye difficult part amader life a 🙂 , decision , aksathe thakbo nki alada hoye jbo .</p>
+            <p>onek bhabna chinnta koreo kichu thik korte parchilam na 😥 , tomar family pressure ar amar past er trauma te amra joriye gechilam , specially ami 😞. ses mes na bollam tomay 🙂.</p>
+            <p>but thakte parlam kothy tomay chara , already tomay bhalobese felechi !,</p>
+            <p>abar dekha korlam , diye aro onek kotha , aro onek doubt er poreo ses mes tomake beche nilam 🥹 , ar jeta kore ami kono bhul korini 😊.</p>
+            <p class="choice-today">aj dekho amra aksathe , 1 bochor hoye gelo ! :)</p>
+          </div>
+        </div>
+        <div class="page-nav">
+          <button class="text-button" type="button" data-memory-back><span aria-hidden="true">←</span> Back</button>
+          <button class="button button-primary" type="button" data-memory-next hidden>The day we became us <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <section class="screen memory proposal-memory" id="basundhara" data-chapter="The day we became us" aria-labelledby="proposal-title" hidden>
+        <div class="memory-layout">
+          <div class="proposal-heading">
+            <p class="eyebrow"><time datetime="2026-03-22">22 March 2026</time> <span aria-hidden="true">·</span> Basundhara</p>
+            <h1 id="proposal-title" tabindex="-1">The day we <em>became us.</em></h1>
+          </div>
+          <figure class="proposal-photo">
+            <span class="proposal-butterfly butterfly-top" aria-hidden="true"></span>
+            <img src="photos/basundhara-proposal.jpg" width="1256" height="1311" alt="The bouquet of yellow flowers and roses, with the blue-stone bracelet on her wrist" loading="lazy">
+            <figcaption>Your flowers and bracelet</figcaption>
+            <span class="proposal-butterfly butterfly-bottom" aria-hidden="true"></span>
+          </figure>
+          <div class="proposal-story">
+            <p class="proposal-context">I’d asked for a month because of my exams. When I came back from college, I finally got to ask you to be with me.</p>
+            <div class="story-copy" lang="bn-Latn">
+              <p>22-03-26 , moen ache ei din ta ? 🙃 , khub nervous chilam ! , basundharay niye gechilam tomay , onekhhon golpo korlam , bhatalam , first time partner hisabe 2 jone time spend korlam 🥹 , litreally mone hochiilo oi bikel ta jno ses na hoy .</p>
+              <p>then finally sahos kore tomake chokh bondho korte bollam .diye flowers ar gift ta niye elam , litreally boste giye amar hatu kapchilo tomar samne .</p>
+              <p>then jokhon tumi hug korle amake , relief feel holo , tokhon ar kono stress chilo na 🥹, seriously just butterflies aschilo . nervous chilam tomar gift ta pochondo hobe nki , but tumi dekhe ja reaction dile..🙃,</p>
+              <p class="proposal-hug">ar ota mone ache toh ?<br><strong>last er hug ta ☺️</strong></p>
+            </div>
+          </div>
+        </div>
+        <div class="page-nav">
+          <button class="text-button" type="button" data-memory-back><span aria-hidden="true">←</span> Back</button>
+          <button class="button button-primary" type="button" data-memory-next hidden>By the river <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <section class="screen memory river-memory" id="by-the-river" data-chapter="By the river" aria-labelledby="river-title" hidden>
+        <div class="memory-layout">
+          <div class="river-heading">
+            <p class="eyebrow" lang="bn-Latn">Nadir dhare</p>
+            <h1 id="river-title" tabindex="-1">By the <em>river.</em></h1>
+          </div>
+          <div class="river-scene" role="img" aria-label="Illustration of two people sitting together by a moonlit river">
+            <span class="river-stars" aria-hidden="true"></span>
+            <span class="river-moon" aria-hidden="true"></span>
+            <span class="far-bank far-bank-left" aria-hidden="true"></span>
+            <span class="far-bank far-bank-right" aria-hidden="true"></span>
+            <span class="river-water" aria-hidden="true"></span>
+            <span class="river-reflection" aria-hidden="true"></span>
+            <span class="near-bank" aria-hidden="true"></span>
+            <span class="river-figure river-figure-left" aria-hidden="true"></span>
+            <span class="river-figure river-figure-right" aria-hidden="true"></span>
+          </div>
+          <div class="story-copy river-story" lang="bn-Latn">
+            <p>Tar por sei din nadir dhare , confession ! ,</p>
+            <p>past trauma , family problems , even fake rumors , sob kichu confess kore ar emotions control korte parlam na , chokher jol hoye sob kotha beriye elo 🙂, but finally sob kichur pore mone holo ebar ar kono badha nei , ar kichu majhe nei , bass amar achi , ar bas amader bhalobasa ☺️.</p>
+            <div class="river-kiss">
+              <p>ar ota bhule gele ki kore hobe 🙃</p>
+              <p class="first-kiss">Amader First Kiss !</p>
+              <p>akhonno mone porle gaye kata diye othe 🤧</p>
+            </div>
+          </div>
+        </div>
+        <div class="page-nav">
+          <button class="text-button" type="button" data-memory-back><span aria-hidden="true">←</span> Back</button>
+          <button class="button button-primary" type="button" data-memory-next hidden>Life with you <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <section class="screen memory keepsake-memory" id="life-with-you" data-chapter="Life with you" aria-labelledby="keepsake-title" hidden>
+        <div class="keepsake-heading">
+          <h1 id="keepsake-title" tabindex="-1">Life <em>with you.</em></h1>
+          <p class="subtitle">Tap a floating cloud to open its album.</p>
+        </div>
+
+        <div class="keepsake-field">
+          <div class="keepsake-sparks" aria-hidden="true"><span>✧</span><span>✦</span><span>✧</span><span>✦</span></div>
+          <div class="keepsake-clusters">
+            <button class="album-cluster" type="button" aria-haspopup="dialog" aria-controls="food-album">
+              <span class="cluster-float">
+                <span class="cloud-shape cluster-cloud" aria-hidden="true"></span>
+                <span class="album-stack" aria-hidden="true">
+                  <img src="photos/food/kfc.jpg" width="1280" height="960" alt="" loading="lazy">
+                  <img src="photos/food/street-food.jpg" width="960" height="1280" alt="" loading="lazy">
+                  <img src="photos/food/heart-cake.jpg" width="720" height="1280" alt="" loading="lazy">
+                </span>
+                <span class="album-title">some delights 😋</span>
+              </span>
+            </button>
+            <button class="album-cluster calls-cluster" type="button" aria-haspopup="dialog" aria-controls="calls-album">
+              <span class="cluster-float">
+                <span class="cloud-shape cluster-cloud" aria-hidden="true"></span>
+                <span class="album-stack" aria-hidden="true">
+                  <img src="photos/video-calls/call-03.jpg" width="720" height="1355" alt="" loading="lazy">
+                  <img src="photos/video-calls/call-09.jpg" width="720" height="1075" alt="" loading="lazy">
+                  <img src="photos/video-calls/call-01.jpg" width="720" height="1447" alt="" loading="lazy">
+                </span>
+                <span class="album-title">Endless video calls</span>
+              </span>
+            </button>
+            <button class="album-cluster time-cluster" type="button" aria-haspopup="dialog" aria-controls="time-album">
+              <span class="cluster-float">
+                <span class="cloud-shape cluster-cloud" aria-hidden="true"></span>
+                <span class="album-stack" aria-hidden="true">
+                  <img src="photos/our-time/time-04.jpg" width="1600" height="1392" alt="" loading="lazy">
+                  <img src="photos/our-time/time-09.jpg" width="1599" height="1200" alt="" loading="lazy">
+                  <img src="photos/our-time/time-03.jpg" width="774" height="1032" alt="" loading="lazy">
+                </span>
+                <span class="album-title">our time</span>
+              </span>
+            </button>
+            <button class="album-cluster secret-cluster" type="button" aria-haspopup="dialog" aria-controls="secret-album">
+              <span class="cluster-float">
+                <span class="cloud-shape cluster-cloud" aria-hidden="true"></span>
+                <span class="album-title">our secret moments</span>
+              </span>
+            </button>
+            <button class="album-cluster year-end-cluster" type="button" aria-haspopup="dialog" aria-controls="year-end-album">
+              <span class="cluster-float">
+                <span class="cloud-shape cluster-cloud" aria-hidden="true"></span>
+                <span class="album-stack" aria-hidden="true">
+                  <img src="photos/last-photo-of-this-year.jpg" width="1032" height="774" alt="" loading="lazy">
+                </span>
+                <span class="album-title">last photo of this year</span>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <dialog class="keepsake-album" id="food-album" aria-labelledby="food-album-title">
+          <div class="album-sky">
+            <span class="cloud-shape album-cloud" aria-hidden="true"></span>
+            <div class="album-header">
+              <div>
+                <h2 id="food-album-title">some delights 😋</h2>
+              </div>
+              <form method="dialog"><button class="album-close" type="submit" aria-label="Close album" autofocus>×</button></form>
+            </div>
+            <div class="album-photos">
+              <div class="album-mist" aria-hidden="true"></div>
+              <div class="album-starlight" aria-hidden="true"><span>✧</span><span>✦</span><span>✧</span><span>✦</span></div>
+              <button class="album-photo album-photo-center" type="button">
+                <img src="photos/food/kfc.jpg" width="1280" height="960" alt="Wraps, fries, fried chicken, and two drinks on a tray" loading="lazy">
+              </button>
+              <button class="album-photo" type="button">
+                <img src="photos/food/sesame-bites.jpg" width="720" height="1280" alt="Glazed bites topped with sesame seeds on a black plate" loading="lazy">
+              </button>
+              <button class="album-photo" type="button">
+                <img src="photos/food/bites-and-soup.jpg" width="864" height="1152" alt="Saucy bites with a little green bowl of soup" loading="lazy" style="--photo-position: center 77%">
+              </button>
+              <button class="album-photo" type="button">
+                <img src="photos/food/chocolate-cup.jpg" width="901" height="1600" alt="Chocolate dessert in a cup with a red topping" loading="lazy" style="--photo-position: center 62%">
+              </button>
+              <button class="album-photo" type="button">
+                <img src="photos/food/heart-cake.jpg" width="720" height="1280" alt="A heart-shaped chocolate cake topped with a little red heart" loading="lazy">
+              </button>
+              <button class="album-photo" type="button">
+                <img src="photos/food/flatbread-and-curry.jpg" width="1324" height="1600" alt="Plates of flatbread and a bowl of curry" loading="lazy">
+              </button>
+              <button class="album-photo" type="button">
+                <img src="photos/food/street-food.jpg" width="960" height="1280" alt="Two street-food plates with dumplings, saucy bites, and soup" loading="lazy" style="--photo-position: center 63%">
+              </button>
+            </div>
+          </div>
+        </dialog>
+
+        <dialog class="keepsake-album calls-album" id="calls-album" aria-labelledby="calls-album-title">
+          <div class="album-sky">
+            <span class="cloud-shape album-cloud" aria-hidden="true"></span>
+            <div class="album-header">
+              <div>
+                <h2 id="calls-album-title">Endless video calls</h2>
+                <p>Tap any photo to see it full size.</p>
+              </div>
+              <form method="dialog"><button class="album-close" type="submit" aria-label="Close album" autofocus>×</button></form>
+            </div>
+            <div class="album-photos">
+              <div class="album-mist" aria-hidden="true"></div>
+              <div class="album-starlight" aria-hidden="true"><span>✧</span><span>✦</span><span>✧</span><span>✦</span></div>
+              <button class="album-photo album-photo-center" type="button">
+                <img src="photos/video-calls/call-01.jpg" width="720" height="1447" alt="Video call screenshot 1 of 10" loading="lazy">
+              </button>
+              <button class="album-photo" type="button">
+                <img src="photos/video-calls/call-02.jpg" width="720" height="1458" alt="Video call screenshot 2 of 10" loading="lazy">
+              </button>
+              <button class="album-photo" type="button">
+                <img src="photos/video-calls/call-03.jpg" width="720" height="1355" alt="Video call screenshot 3 of 10" loading="lazy">
+              </button>
+              <button class="album-photo" type="button">
+                <img src="photos/video-calls/call-04.jpg" width="720" height="1309" alt="Video call screenshot 4 of 10" loading="lazy">
+              </button>
+              <button class="album-photo" type="button">
+                <img src="photos/video-calls/call-05.jpg" width="720" height="1348" alt="Video call screenshot 5 of 10" loading="lazy">
+              </button>
+              <button class="album-photo" type="button">
+                <img src="photos/video-calls/call-06.jpg" width="720" height="1472" alt="Video call screenshot 6 of 10" loading="lazy">
+              </button>
+              <button class="album-photo" type="button">
+                <img src="photos/video-calls/call-07.jpg" width="540" height="1113" alt="Video call screenshot 7 of 10" loading="lazy">
+              </button>
+              <button class="album-photo" type="button">
+                <img src="photos/video-calls/call-08.jpg" width="720" height="1013" alt="Video call screenshot 8 of 10" loading="lazy">
+              </button>
+              <button class="album-photo" type="button">
+                <img src="photos/video-calls/call-09.jpg" width="720" height="1075" alt="Video call screenshot 9 of 10" loading="lazy">
+              </button>
+              <button class="album-photo" type="button">
+                <img src="photos/video-calls/call-10.jpg" width="720" height="1600" alt="Video call screenshot 10 of 10" loading="lazy">
+              </button>
+            </div>
+          </div>
+        </dialog>
+
+        <dialog class="keepsake-album time-album" id="time-album" aria-labelledby="time-album-title">
+          <div class="album-sky">
+            <span class="cloud-shape album-cloud" aria-hidden="true"></span>
+            <div class="album-header">
+              <div>
+                <h2 id="time-album-title">our time</h2>
+                <p>Tap any photo to see it full size.</p>
+              </div>
+              <form method="dialog"><button class="album-close" type="submit" aria-label="Close album" autofocus>×</button></form>
+            </div>
+            <div class="album-photos">
+              <div class="album-mist" aria-hidden="true"></div>
+              <div class="album-starlight" aria-hidden="true"><span>✧</span><span>✦</span><span>✧</span><span>✦</span></div>
+              <button class="album-photo" type="button" style="--enter: 0.100s">
+                <img src="photos/our-time/time-01.jpg" width="1032" height="774" alt="Photo 1 of 16" loading="lazy">
+              </button>
+              <button class="album-photo" type="button" style="--enter: 0.135s">
+                <img src="photos/our-time/time-02.jpg" width="977" height="1280" alt="Photo 2 of 16" loading="lazy">
+              </button>
+              <button class="album-photo" type="button" style="--enter: 0.170s">
+                <img src="photos/our-time/time-03.jpg" width="774" height="1032" alt="Photo 3 of 16" loading="lazy">
+              </button>
+              <button class="album-photo" type="button" style="--enter: 0.205s">
+                <img src="photos/our-time/time-04.jpg" width="1600" height="1392" alt="Photo 4 of 16" loading="lazy">
+              </button>
+              <button class="album-photo" type="button" style="--enter: 0.240s">
+                <img src="photos/our-time/time-05.jpg" width="1032" height="774" alt="Photo 5 of 16" loading="lazy">
+              </button>
+              <button class="album-photo" type="button" style="--enter: 0.275s">
+                <img src="photos/our-time/time-06.jpg" width="960" height="1280" alt="Photo 6 of 16" loading="lazy">
+              </button>
+              <button class="album-photo" type="button" style="--enter: 0.310s">
+                <img src="photos/our-time/time-07.jpg" width="960" height="1280" alt="Photo 7 of 16" loading="lazy">
+              </button>
+              <button class="album-photo" type="button" style="--enter: 0.345s">
+                <img src="photos/our-time/time-08.jpg" width="1152" height="864" alt="Photo 8 of 16" loading="lazy">
+              </button>
+              <button class="album-photo" type="button" style="--enter: 0.380s">
+                <img src="photos/our-time/time-09.jpg" width="1599" height="1200" alt="Photo 9 of 16" loading="lazy">
+              </button>
+              <button class="album-photo" type="button" style="--enter: 0.415s">
+                <img src="photos/our-time/time-10.jpg" width="774" height="1032" alt="Photo 10 of 16" loading="lazy">
+              </button>
+              <button class="album-photo" type="button" style="--enter: 0.450s">
+                <img src="photos/our-time/time-11.jpg" width="960" height="1280" alt="Photo 11 of 16" loading="lazy">
+              </button>
+              <button class="album-photo" type="button" style="--enter: 0.485s">
+                <img src="photos/our-time/time-12.jpg" width="774" height="1032" alt="Photo 12 of 16" loading="lazy">
+              </button>
+              <button class="album-photo" type="button" style="--enter: 0.520s">
+                <img src="photos/our-time/time-13.jpg" width="864" height="1152" alt="Photo 13 of 16" loading="lazy">
+              </button>
+              <button class="album-photo" type="button" style="--enter: 0.555s">
+                <img src="photos/our-time/time-14.jpg" width="864" height="1152" alt="Photo 14 of 16" loading="lazy">
+              </button>
+              <button class="album-photo" type="button" style="--enter: 0.590s">
+                <img src="photos/our-time/time-15.jpg" width="1200" height="1599" alt="Photo 15 of 16" loading="lazy">
+              </button>
+              <button class="album-photo" type="button" style="--enter: 0.625s">
+                <img src="photos/our-time/time-16.jpg" width="774" height="1032" alt="Photo 16 of 16" loading="lazy">
+              </button>
+            </div>
+          </div>
+        </dialog>
+
+        <dialog class="keepsake-album secret-album" id="secret-album" aria-labelledby="secret-album-title">
+          <div class="album-sky">
+            <span class="cloud-shape album-cloud" aria-hidden="true"></span>
+            <div class="album-header">
+              <div>
+                <h2 id="secret-album-title">our secret moments</h2>
+                <p>Tap any photo to see it full size.</p>
+              </div>
+              <form method="dialog"><button class="album-close" type="submit" aria-label="Close album" autofocus>×</button></form>
+            </div>
+            <nav class="secret-switch" aria-label="Secret album sections">
+              <button id="secret-part-one-tab" type="button" aria-controls="secret-part-one" aria-pressed="true">Part one</button>
+              <button id="secret-part-two-tab" type="button" aria-controls="secret-part-two" aria-pressed="false">Part two</button>
+            </nav>
+            <section class="secret-part" id="secret-part-one" aria-labelledby="secret-part-one-tab">
+              <div class="album-photos">
+                <div class="album-mist" aria-hidden="true"></div>
+                <div class="album-starlight" aria-hidden="true"><span>✧</span><span>✦</span><span>✧</span><span>✦</span></div>
+                <button class="album-photo album-photo-center" type="button">
+                  <img src="photos/secret-moments/part-one/moment-01.jpg" width="1028" height="1336" alt="Part one, photo 1 of 7" loading="lazy">
+                </button>
+                <button class="album-photo" type="button">
+                  <img src="photos/secret-moments/part-one/moment-02.jpg" width="1032" height="774" alt="Part one, photo 2 of 7" loading="lazy">
+                </button>
+                <button class="album-photo" type="button">
+                  <img src="photos/secret-moments/part-one/moment-03.jpg" width="960" height="1280" alt="Part one, photo 3 of 7" loading="lazy">
+                </button>
+                <button class="album-photo" type="button">
+                  <img src="photos/secret-moments/part-one/moment-04.jpg" width="1032" height="774" alt="Part one, photo 4 of 7" loading="lazy">
+                </button>
+                <button class="album-photo" type="button">
+                  <img src="photos/secret-moments/part-one/moment-05.jpg" width="1280" height="960" alt="Part one, photo 5 of 7" loading="lazy">
+                </button>
+                <button class="album-photo" type="button">
+                  <img src="photos/secret-moments/part-one/moment-06.jpg" width="774" height="1032" alt="Part one, photo 6 of 7" loading="lazy">
+                </button>
+                <button class="album-photo" type="button">
+                  <img src="photos/secret-moments/part-one/moment-07.jpg" width="1032" height="774" alt="Part one, photo 7 of 7" loading="lazy">
+                </button>
+              </div>
+            </section>
+            <section class="secret-part secret-part-two" id="secret-part-two" aria-labelledby="secret-part-two-tab" hidden>
+              <div class="album-photos">
+                <div class="album-mist" aria-hidden="true"></div>
+                <button class="album-photo" type="button" style="--enter: 0.100s">
+                  <img src="photos/secret-moments/part-two/moment-01.jpg" width="1032" height="774" alt="Part two, photo 1 of 17" loading="lazy">
+                </button>
+                <button class="album-photo" type="button" style="--enter: 0.134s">
+                  <img src="photos/secret-moments/part-two/moment-02.jpg" width="720" height="1280" alt="Part two, photo 2 of 17" loading="lazy">
+                </button>
+                <button class="album-photo" type="button" style="--enter: 0.168s">
+                  <img src="photos/secret-moments/part-two/moment-03.jpg" width="888" height="1280" alt="Part two, photo 3 of 17" loading="lazy">
+                </button>
+                <button class="album-photo" type="button" style="--enter: 0.202s">
+                  <img src="photos/secret-moments/part-two/moment-04.jpg" width="1280" height="720" alt="Part two, photo 4 of 17" loading="lazy">
+                </button>
+                <button class="album-photo" type="button" style="--enter: 0.236s">
+                  <img src="photos/secret-moments/part-two/moment-05.jpg" width="774" height="1032" alt="Part two, photo 5 of 17" loading="lazy">
+                </button>
+                <button class="album-photo" type="button" style="--enter: 0.270s">
+                  <img src="photos/secret-moments/part-two/moment-06.jpg" width="1032" height="774" alt="Part two, photo 6 of 17" loading="lazy">
+                </button>
+                <button class="album-photo" type="button" style="--enter: 0.304s">
+                  <img src="photos/secret-moments/part-two/moment-07.jpg" width="774" height="1032" alt="Part two, photo 7 of 17" loading="lazy">
+                </button>
+                <button class="album-photo" type="button" style="--enter: 0.338s">
+                  <img src="photos/secret-moments/part-two/moment-08.jpg" width="774" height="1032" alt="Part two, photo 8 of 17" loading="lazy">
+                </button>
+                <button class="album-photo" type="button" style="--enter: 0.372s">
+                  <img src="photos/secret-moments/part-two/moment-09.jpg" width="720" height="1280" alt="Part two, photo 9 of 17" loading="lazy">
+                </button>
+                <button class="album-photo" type="button" style="--enter: 0.406s">
+                  <img src="photos/secret-moments/part-two/moment-10.jpg" width="774" height="1032" alt="Part two, photo 10 of 17" loading="lazy">
+                </button>
+                <button class="album-photo" type="button" style="--enter: 0.440s">
+                  <img src="photos/secret-moments/part-two/moment-11.jpg" width="720" height="1280" alt="Part two, photo 11 of 17" loading="lazy">
+                </button>
+                <button class="album-photo" type="button" style="--enter: 0.474s">
+                  <img src="photos/secret-moments/part-two/moment-12.jpg" width="720" height="1280" alt="Part two, photo 12 of 17" loading="lazy">
+                </button>
+                <button class="album-photo" type="button" style="--enter: 0.508s">
+                  <img src="photos/secret-moments/part-two/moment-13.jpg" width="1032" height="774" alt="Part two, photo 13 of 17" loading="lazy">
+                </button>
+                <button class="album-photo" type="button" style="--enter: 0.542s">
+                  <img src="photos/secret-moments/part-two/moment-14.jpg" width="1032" height="477" alt="Part two, photo 14 of 17" loading="lazy">
+                </button>
+                <button class="album-photo" type="button" style="--enter: 0.576s">
+                  <img src="photos/secret-moments/part-two/moment-15.jpg" width="720" height="1280" alt="Part two, photo 15 of 17" loading="lazy">
+                </button>
+                <button class="album-photo" type="button" style="--enter: 0.610s">
+                  <img src="photos/secret-moments/part-two/moment-16.jpg" width="1152" height="864" alt="Part two, photo 16 of 17" loading="lazy">
+                </button>
+                <button class="album-photo" type="button" style="--enter: 0.644s">
+                  <img src="photos/secret-moments/part-two/moment-17.jpg" width="1152" height="864" alt="Part two, photo 17 of 17" loading="lazy">
+                </button>
+              </div>
+            </section>
+          </div>
+        </dialog>
+
+        <dialog class="keepsake-album year-end-album" id="year-end-album" aria-labelledby="year-end-title">
+          <div class="album-sky">
+            <span class="cloud-shape album-cloud" aria-hidden="true"></span>
+            <div class="album-header">
+              <div>
+                <h2 id="year-end-title">last photo of this year</h2>
+                <p>Tap the photo to see it full size.</p>
+              </div>
+              <form method="dialog"><button class="album-close" type="submit" aria-label="Close album" autofocus>×</button></form>
+            </div>
+            <div class="album-photos">
+              <div class="album-mist" aria-hidden="true"></div>
+              <div class="album-starlight" aria-hidden="true"><span>✧</span><span>✦</span><span>✧</span><span>✦</span></div>
+              <button class="album-photo album-photo-center" type="button">
+                <img src="photos/last-photo-of-this-year.jpg" width="1032" height="774" alt="Our photo together at the table" loading="lazy">
+              </button>
+            </div>
+          </div>
+        </dialog>
+
+        <dialog class="album-viewer" aria-label="Full-size photo">
+          <form method="dialog"><button class="album-close" type="submit" aria-label="Close photo" autofocus>×</button></form>
+          <img alt="">
+        </dialog>
+
+        <div class="page-nav">
+          <button class="text-button" type="button" data-memory-back><span aria-hidden="true">←</span> Back</button>
+          <button class="button button-primary" type="button" data-memory-next hidden>A letter for you <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <section class="screen memory letter-memory" id="anniversary-letter" data-chapter="A letter for you" aria-labelledby="letter-title" hidden>
+        <header class="letter-heading">
+          <div class="letter-garden" aria-hidden="true"></div>
+          <h1 id="letter-title" tabindex="-1">A letter <em>for you.</em></h1>
+        </header>
+        <div class="letter-envelope-scene">
+          <div class="letter-sparks" aria-hidden="true"><span>✧</span><span>✦</span><span>✧</span><span>✦</span></div>
+          <button class="letter-envelope" type="button" aria-label="Open the envelope" aria-controls="letter-paper" aria-expanded="false">
+            <span class="envelope-art" aria-hidden="true">
+              <span class="envelope-liner"></span>
+              <span class="folded-note">♡</span>
+              <span class="envelope-folds"></span>
+              <span class="envelope-flap"></span>
+              <span class="envelope-seal">♥</span>
+            </span>
+            <span class="envelope-caption">Tap the seal to open</span>
+          </button>
+          <div class="letter-burst" aria-hidden="true"></div>
+        </div>
+        <article class="letter-paper" id="letter-paper" aria-labelledby="letter-paper-title" hidden>
+          <h2 id="letter-paper-title" tabindex="-1">For you, Sona <span aria-hidden="true">♡</span></h2>
+          <div class="letter-message" lang="bn-Latn">
+            <p>Thik ajker dine last year Amar Dekha Hoyechilo , tokhkn keo kauke chintam O nah , keo exist kore etai jantam na 🙄.</p>
+            <p>Ar Akhon Dekho , ake oporke ak Bela na dekhe thakte Pari na 🥲, ake oporer aowaj na sunle din suru hoy na 🥹. Bhablei kirokom lge Bapar ta .</p>
+            <p>Life er sob Kichu te Tumi include Hoye gecho, future er sob plan , sob dream sob desire E Tumi add on Hoye gecho 🙃, tomake Chara Kono Kichu bhabai jay na AKhkn . Sob Kichu te Khali tomakei chai 🤧.</p>
+            <p>Khub ichhe chilo ebare Mela jeoar ajke Tomar sathe but Holo na 🥺, but ETA bhebe nischinte achi je er por theke prottek ta Christmas toh Tomar songei katbe 🙃,<br>Tokhkn noy jbo ... 😊 .</p>
+            <p>1 bochor Ki kore kete gelo bujhtei parlam na , but ETA jinis realise korechi , Baki jibon Tao Erom Tomar Sathei katiye dite chai Sona 🥹 .</p>
+            <p class="letter-signoff">I love you Sona 💝<br>I love you soooo muchh ☺️😘</p>
+          </div>
+          <div class="letter-replies">
+            <button type="button" class="love-reply">i love you too</button>
+            <button type="button" class="tease-reply">i hate you</button>
+          </div>
+          <div class="reply-hearts" role="status"></div>
+        </article>
+        <div class="page-nav">
+          <button class="text-button" type="button" data-memory-back><span aria-hidden="true">←</span> Back</button>
           <button class="button button-primary" type="button" data-memory-next hidden>Next memory <span aria-hidden="true">→</span></button>
         </div>
       </section>
     </div>
   </main>
+
+  <dialog class="hug" aria-labelledby="hug-title">
+    <form method="dialog"><button aria-label="Back to the letter">×</button></form>
+    <div class="hug-scene" aria-hidden="true">
+      <svg viewBox="0 0 400 340">
+        <path d="M200 309 C156 275 22 199 22 106 C22 14 145 2 200 84 C255 2 378 14 378 106 C378 199 244 275 200 309Z" pathLength="1"/>
+      </svg>
+      <div class="hug-pair"></div>
+      <span class="hug-heart">♥</span>
+    </div>
+    <h2 id="hug-title">I love you, Sona ♡</h2>
+    <button class="hug-again" type="button">Hug again</button>
+  </dialog>
 
   <footer class="site-footer wrap">
     <span>Christmas 2025 <span aria-hidden="true">♡</span> Christmas 2026</span>
@@ -155,4 +691,3 @@
   </footer>
 </body>
 </html>
-

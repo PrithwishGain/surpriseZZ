@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 150">
+  <defs>
+    <linearGradient id="rose" x2=".7" y2="1">
+      <stop stop-color="#ffd5cd"/><stop offset="1" stop-color="#bc4767"/>
+    </linearGradient>
+    <g id="bloom" fill="url(#rose)">
+      <path d="M0 0C-54-6-25-47-9-26C-8-57 31-36 20-16C53-22 41 18 23 14C37 42-5 48-6 26C-30 46-48 8-21 3Z"/>
+      <path d="M-19 0Q-20-25 3-18T19 5Q8 25-8 18T-19 0" stroke="#ffded0" stroke-width="2"/>
+      <path d="M-12 2Q7-17 13 0Q8 17-5 8T6-1" fill="none" stroke="#a73856" stroke-width="3"/>
+      <circle r="4" fill="#ffda8a"/>
+    </g>
+  </defs>
+  <path d="M17 124Q18 17 169 15M28 73Q47 37 89 72M58 40Q95 29 131 51" fill="none" stroke="#b58b52" stroke-width="2"/>
+  <path fill="#749887" d="M25 81Q-5 74 6 42Q24 52 25 81M21 96Q31 67 54 79Q48 96 21 96M19 112Q37 99 34 94Q39 119 19 112M79 31Q89 1 121 8Q109 27 79 31M108 40Q122 21 151 39Q136 53 108 40M129 18Q151 0 174 11Q154 22 129 18"/>
+  <use href="#bloom" transform="translate(48 38) scale(.86)"/>
+  <use href="#bloom" transform="translate(86 55) rotate(38) scale(.51)"/>
+  <use href="#bloom" transform="translate(18 125) scale(.33)"/>
+  <path fill="#d5a04c" d="M71 88l3 11 9 3-9 3-3 11-3-11-9-3 9-3ZM132 55l2 7 7 2-7 2-2 7-2-7-7-2 7-2Z"/>
+</svg>
